@@ -1,0 +1,2 @@
+{"level":"info","message":{"duration":"15ms","method":"GET","status":200,"url":"/test"}}
+{"level":"info","message":{"duration":"5ms","method":"GET","status":404,"url":"/favicon.ico"}}
